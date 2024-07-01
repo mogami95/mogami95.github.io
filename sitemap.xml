@@ -1,200 +1,124 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  
   <url>
+    <loc>https://mogami95.github.io/post/monthly-20240701/</loc>
+    <lastmod>2024-07-01T00:01:01-07:00</lastmod>
+  </url><url>
+    <loc>https://mogami95.github.io/</loc>
+    <lastmod>2024-07-01T00:01:01-07:00</lastmod>
+  </url><url>
     <loc>https://mogami95.github.io/post/monthly-20240329/</loc>
     <lastmod>2024-03-29T00:01:01-07:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://mogami95.github.io/</loc>
-    <lastmod>2024-03-29T00:01:01-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/monthly-20231230/</loc>
     <lastmod>2023-12-30T00:01:01-08:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/monthly-20230904/</loc>
     <lastmod>2023-09-04T00:01:01-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/banff-lakelouise-202306/</loc>
     <lastmod>2023-07-08T00:01:01-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/calgary-202306/</loc>
     <lastmod>2023-07-07T00:01:01-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/monthly-20230522/</loc>
     <lastmod>2023-05-22T00:01:01-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/monthly-20230305/</loc>
     <lastmod>2023-03-05T00:01:01-08:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/monthly-20230101/</loc>
     <lastmod>2023-01-01T00:01:01-08:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/monthly-20221127/</loc>
     <lastmod>2022-11-27T00:59:59-08:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/monthly-20221010/</loc>
     <lastmod>2022-10-08T14:59:59-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/monthly-20220806/</loc>
     <lastmod>2022-08-06T14:59:59-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/monthly-20220801/</loc>
     <lastmod>2022-08-01T04:59:59-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/monthly-20220523/</loc>
     <lastmod>2022-05-23T14:59:59-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/monthly-20220420/</loc>
     <lastmod>2022-04-20T18:59:59-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/monthly-20220217/</loc>
     <lastmod>2022-02-17T01:59:59-08:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/monthly-20211231/</loc>
     <lastmod>2021-12-30T21:59:59-08:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/monthly-20210925/</loc>
     <lastmod>2021-09-25T10:59:33-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/monthly-20210807/</loc>
     <lastmod>2021-08-07T23:59:33-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/monthly-20210604/</loc>
     <lastmod>2021-06-04T03:59:33-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/monthly-20210429/</loc>
     <lastmod>2021-04-29T20:59:33-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/monthly-20210322/</loc>
     <lastmod>2021-03-22T21:48:44-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/weekly-20210214/</loc>
     <lastmod>2021-02-14T16:48:44-08:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/about_mogami_nakayama/</loc>
     <lastmod>2021-01-30T22:48:44-08:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/weekly-20210116/</loc>
     <lastmod>2021-01-16T16:48:44-08:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/weekly-20201227/</loc>
     <lastmod>2020-12-27T16:48:44-08:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/weekly-20201205/</loc>
     <lastmod>2020-12-05T20:48:44-08:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/weekly-20201115/</loc>
     <lastmod>2020-11-15T10:48:33-08:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/weekly-20201101/</loc>
     <lastmod>2020-11-01T14:58:33-08:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/weekly-20201024/</loc>
     <lastmod>2020-10-24T10:58:33-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/weekly-20201010/</loc>
     <lastmod>2020-10-10T15:00:00-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/stargazing-20201007/</loc>
     <lastmod>2020-10-07T21:04:45-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/weekly-20201004/</loc>
     <lastmod>2020-10-04T12:55:30-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/burnaby-mountain-20200927/</loc>
     <lastmod>2020-09-27T15:59:12-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/weekly-20200927/</loc>
     <lastmod>2020-09-27T13:20:25-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/stanley-park-20200920/</loc>
     <lastmod>2020-09-20T17:48:20-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/weekly-20200920/</loc>
     <lastmod>2020-09-20T10:22:30-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/post/qna/</loc>
     <lastmod>2020-09-20T10:14:30-07:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://mogami95.github.io/about/</loc>
-    <priority>0</priority>
   </url>
-  
 </urlset>
